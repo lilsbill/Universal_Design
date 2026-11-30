@@ -106,7 +106,7 @@ footer
   text-align: center;
 }
 
-ul 
+.top ul 
 {
   list-style-type: none;
   display:flex;
@@ -115,7 +115,7 @@ ul
   font-weight: 500;
 }
 
-ul li 
+.top ul li 
 {
   float: right;
 }
