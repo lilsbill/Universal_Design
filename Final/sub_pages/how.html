@@ -8,11 +8,12 @@
     <title>How</title>
 </head>
 <body>
-    <div class="top">
     <a href="#main_content" class="sr-only">Skip to main content</a>
+    <div class="top">
         <header>
             <h1 >Universal Design</h1>
         </header>
+        <a href="#main_content" class="sr-only">Skip Navigation</a>
         <nav aria-label="Main Navigation">
             <h2 class="sr-only">Main Navigation</h2>
             <ul>
@@ -24,7 +25,7 @@
         </nav>
     </div>
 
-    <main id="main_content">
+    <main id="main_content" aria-label="Main Content">
         <section>
             <h2>How do we apply these ideas</h2>
             <p>You may be asking yourself, ok I get it I should make my websites accessible, but how? How do I follow all the rules to ensure that my site is accessible
@@ -34,8 +35,80 @@
                 Design will be second nature. 
             </p>
 
+            <h2>How to start</h2>
+            <p>The best way to start designing is to just begin. Starting with a blank html document can feel quite daunting but practice makes perfect. Focusing on 
+                using headers, figures, sections and footers instead of untitled divs is an amazing way to start implementing these. Altering how you code can feels
+                scary but before you know it it will be second nature. 
+            </p>
+
+            <h2>What to do when coding</h2>
+            <section class="seven">
+                <h3>Semantic HTML</h3>
+                <p>Semantic html is the process of using header, main, nav and footer instead of blank divs. This makes it easier for screen reading to understand
+                    the hierarchy and organizes the code. 
+                </p>
+                <p>Instead of an untitled div such as &lt;div&gt;&lt;/div&gt;
+                    one can use: &lt;header&gt;&lt;/header&gt;. Here the heicharcy is clearly defined and easy to follow. </p>
+
+            </section>
+            <br>
+            <section class="seven">
+                <h3>Color Contrast</h3>
+                <p>Color contrast is extremely important when designing a site, ensuring your colors are not 
+                    too close is a great way to make sure that the there is enough contrast. Focusing on using a dark background with light text or vis
+                    versa is important. Using the resources below is a great way to ensure you are reaching the 
+                    standards for color contrast. 
+                </p>
+            </section>
+            <br>
+            <section class="seven">
+                <h3>Font and fontsize</h3>
+                <p>Choosing a reasonable font is extremely important in the readability of ones site. In addition to having a font that is easy to read one should
+                    also make sure the size is appropriate. Making text too small or too large can greatly affect the accessibility of ones site. 
+                </p>
+            </section>
+            <br>
+            <section class="seven">
+                <h3>Adding elements for screen readers only</h3>
+                <p>Many people rely solely on screen readers to navigate sites, so developers can add specific items only for the screen reader. The best one is a skip nav.
+                    All it is is a simple link that skips the general navigation of the site allowing for screen readers to avoid going through the navigation each time
+                    they enter the site. The best way to incorporate this is including a css class that hides the functions for everyone but screen readers. 
+                
+                    For example this link takes the user from the top of the page to where the main content is designated:
+                </p>
+                <code>
+                    &lt;a href="#main_content" class="sr-only">Skip to main content&lt;/a&gt;
+                </code>
+                    <br>
+                <p>
+                    The css class below is used so it hides for other users
+                </p>
+                <pre>
+                    <code>
+.sr-only 
+{
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+                    </code>
+                </pre>
+                
+                <p>
+                    By using this class, screen readers can easily move through the site without using the navigation a million times
+                </p>
+            </section>
+
             <h2>Helpful Extensions and sites</h2>
-            <p>There are a number of amazing chrome extensions and websites to assist and check with accessibility</p>
+            <p>There are a number of amazing chrome extensions and websites to assist and check with accessibility, helping you check to make sure that you are 
+                reaching all of the milestones for accessible design and explaining how to fix your site if there are issues. 
+            </p>
             <section class="seven">
                 <h3>HTML5 Validator</h3>
                 <p>A validator runs through the sites code and ensures it follows all the HTML 5 rules to ensure accessibility and no code errors. It will show
@@ -83,6 +156,7 @@
                 about Universal Design in the future no matter what it is you are building. This is something we need to all be thinking about. Empathy is one of the greatest
                 human skills and people need to focus more on what is happening around them instead of just what affects them personally. 
             </p>
+            Return to home: <a href="../final.html">Home</a>
         </section>
     </main>
     <footer>
