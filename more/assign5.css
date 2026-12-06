@@ -276,9 +276,13 @@ button
   {
     padding-right: 25px;
   }
+}
 
+
+@media (max-width: 1100px)
+{
   #box
-  {
-    display: block;
-  }
+    {
+      display: block;
+    }
 }
