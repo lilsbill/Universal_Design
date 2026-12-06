@@ -11,16 +11,158 @@
     border: 0;
 }
 
-header, nav, main, footer 
+
+section
 {
   padding: 1em;
   max-width: 900px;
   margin: auto;
 }
 
+footer
+{
+  margin-left: 20px;
+  margin-right: 20px;
+  text-align: center;
+}
+
+header, nav
+{
+  padding: 1em;
+  margin: auto;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+#box
+{
+  display: flex;
+  gap: 20px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+main
+{
+  flex: 3;
+}
+
+aside 
+{
+  flex: 1; 
+  background-color: #fefefe;
+  padding: 15px;
+  border: 20px solid #fefefe; 
+  border-radius: 20px;
+  line-height: 3em;
+}
+
+a
+{
+  font-size: 20px;
+}
+
 body
 {
-    font-family: "Noto Sans Mayan Numerals", sans-serif;
+  background-color: rgb(244, 220, 255);
+}
+
+section
+{
+  background-color: white;
+  border: 20px solid #fefefe; 
+  border-radius: 20px;
+}
+
+footer
+{
+  background-color: white;
+  border: 20px solid #fefefe; 
+  border-radius: 20px;
+}
+
+table
+{
+  font-family: "Noto Sans Mayan Numerals", sans-serif;
+}
+
+header
+{
+  background-color: white;
+  border: 20px solid #fefefe; 
+  border-radius: 20px;
+}
+
+nav
+{
+  background-color: white;
+  border: 20px solid #fefefe; 
+  border-radius: 20px;
+}
+
+nav ul
+{
+  list-style-type: none;
+  display:flex;
+  justify-content: center;
+  font-size: 32px; 
+  font-weight: 500;
+}
+
+ul li
+{
+  float: right;
+}
+
+li a 
+{
+  display: block;
+  padding: 20px 100px;
+  text-decoration: none;
+  font-size: 30px;
+  padding-left: 20px;
+}
+
+.shows
+{
+  line-height: 3em;
+}
+
+.tv_show
+{
+  background-color: #eee;
+  border: 20px solid #eee;
+  border-radius: 20px;
+}
+
+p
+{
+  font-family: "Noto Sans Mayan Numerals", sans-serif;
+}
+
+h1,h2,h3, a
+{
+  font-family: "Domine", serif;
+}
+
+h1
+{
+  font-size: 40px;
+}
+
+h2
+{
+  font-size: 30px;
+}
+
+h3
+{
+  font-size: 25px;
+}
+
+p
+{
+  font-size: 18px;
 }
 
 table 
@@ -41,6 +183,13 @@ th
 {
   border: 1px solid #888;
   padding: 0.5em;
+}
+
+img 
+{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 td
@@ -84,4 +233,52 @@ button
     height: 20%;
     font-size: 20px;
     
+}
+
+@media (max-width: 600px)
+{
+  table 
+  {
+    border-collapse: collapse;
+    width: 10%;
+    font-size: 10px;
+    a
+    {
+      font-size: 10px;
+    }
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  button
+  {
+    width: 80%;
+    height: 20%;
+    font-size: 20px;
+      
+  }
+
+  img
+  {
+    width: 65%;
+  }
+
+  nav ul 
+  {
+    flex-direction: column;
+    gap: 0.6rem;
+    align-items: center;
+    text-align: center;
+    padding-right: 40px;
+  }
+  li a
+  {
+    padding-right: 25px;
+  }
+
+  #box
+  {
+    display: block;
+  }
 }
