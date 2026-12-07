@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css_lay.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mayan+Numerals&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <br>
+    <h1 class="sr-only">Accessible Navigation</h1>
+    <a href="#main" class="sr-only">Skip to main content</a>
+
+    <header aria-label="Page header">
+        <h1>CSS layout</h1>
+        <p>This is a site the shows a basic CSS layout, including asides and navs that adjust depending on the device
+        </p>
+    </header>
+    <br>
+    <nav aria-label="Main site navigation">
+        <h2 class="sr-only">Main Site Navigation</h2>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#text"> Text</a></li>
+            <li><a href="#cool">Cool</a></li>
+            <li><a href="#info">Info</a></li>
+        </ul>
+    </nav>
+    <br>
+    <div id="box">
+        <aside>
+            <h3>Fun facts</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Numquam voluptatem accusamus nostrum iure sed voluptate totam id quis, sunt nesciunt eos sapiente minus quidem modi et ex velit quos distinctio?
+            </p>
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi, fugit sed? Libero vel blanditiis facere totam doloribus ducimus aliquam nisi quasi quo rem, quos sunt voluptatum dicta praesentium veniam porro.
+            </p>
+        </aside>
+        <br>
+        <main id="main">
+            <section id="about">
+                <h2>About This Page</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium, inventore unde at dolor voluptatem ut sed, earum quo ipsam nisi praesentium voluptatum consequuntur voluptatibus blanditiis officiis similique doloremque culpa! Libero. 
+                </p>
+            </section>
+            <br>
+            <section id="text">
+                <h2>Text here</h2>
+                <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit recusandae veniam distinctio saepe veritatis quia quisquam, et ducimus! Possimus, ea unde? Dolores, labore delectus saepe exercitationem corporis maiores impedit nemo.
+                </p>
+            </section>
+            <br>
+            <section id="cool">
+                <h2>Cool</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam fugiat accusantium nam voluptas at, minus aspernatur excepturi officia ipsum. Maiores quod aliquam neque deleniti inventore qui cum nostrum nobis dignissimos.</p>
+            </section>
+            <br>
+            <section id="info">
+                <h2>Info</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam fugiat accusantium nam voluptas at, minus aspernatur excepturi officia ipsum. Maiores quod aliquam neque deleniti inventore qui cum nostrum nobis dignissimos.</p>
+            </section>
+        </main>
+        <br>
+        <aside>
+            <h3>Thank you</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nihil accusamus, iure a autem sequi doloremque consectetur aperiam architecto perspiciatis assumenda sunt nostrum ad quam maiores quidem ea laborum ducimus? Excepturi.</p>
+        </aside>
+    </div>
+    <br>
+    <footer>
+        <p>Thanks for reading through my site! Hopefully you learned something new!</p>
+    </footer>
+</body>
+</html>
